@@ -1,0 +1,14 @@
+{
+  "posts_per_day": {"min": 0, "max": 3},
+  "hours_between_posts": 3,
+  "lowest_review_score": 8,
+  "tries_per_idea": 2,
+  "replies_per_day": 20,
+  "replies_per_comment": 1,
+  "cloud_budget_per_day": 0,
+  "finished_posts_in_reserve": 4,
+  "minutes_without_sign_of_life": 25,
+  "free_disk_gb": 25,
+  "agents_may_change": ["posts_per_day", "posting_times", "format_shares"],
+  "days_between_changes": 7
+}
